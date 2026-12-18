@@ -1,0 +1,61 @@
+{
+  "reference_date": "2026-12-18",
+  "marks": [
+    {
+      "name": "NOVA LUME",
+      "classes": "35, 42",
+      "goods": "branding studio services",
+      "status": "searching",
+      "searched_exact": true,
+      "searched_similar": true,
+      "classes_defined": true,
+      "owner_defined": true,
+      "specimen_ready": true,
+      "conflicts_resolved": true,
+      "conflicts_count": 0,
+      "renewal_date": ""
+    },
+    {
+      "name": "ORBE CAFÉ",
+      "classes": "30, 43",
+      "goods": "coffee and café services",
+      "status": "searching",
+      "searched_exact": true,
+      "searched_similar": false,
+      "classes_defined": true,
+      "owner_defined": true,
+      "specimen_ready": false,
+      "conflicts_resolved": false,
+      "conflicts_count": 1,
+      "renewal_date": ""
+    },
+    {
+      "name": "VELA NORTE",
+      "classes": "25",
+      "goods": "clothing",
+      "status": "registered",
+      "searched_exact": true,
+      "searched_similar": true,
+      "classes_defined": true,
+      "owner_defined": true,
+      "specimen_ready": true,
+      "conflicts_resolved": true,
+      "conflicts_count": 0,
+      "renewal_date": "2027-03-15"
+    },
+    {
+      "name": "MARÉ ALTA",
+      "classes": "",
+      "goods": "surf school",
+      "status": "idea",
+      "searched_exact": false,
+      "searched_similar": false,
+      "classes_defined": false,
+      "owner_defined": false,
+      "specimen_ready": false,
+      "conflicts_resolved": false,
+      "conflicts_count": 2,
+      "renewal_date": ""
+    }
+  ]
+}
